@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="th"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>เติมเกม Valorant (VP) -Ranking Shop</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@400;500;600;700&amp;family=Spline+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "primary": "#d0bcff",
+            "background": "#141123",
+            "on-surface-variant": "#cbc3d7",
+            "error-container": "#93000a",
+            "primary-fixed": "#e9ddff",
+            "secondary-fixed": "#f0dbff",
+            "outline-variant": "#494454",
+            "surface-container-highest": "#363246",
+            "secondary": "#ddb7ff",
+            "surface-container": "#201d30",
+            "on-error-container": "#ffdad6",
+            "tertiary-container": "#a476ff",
+            "void-bg": "#0B0914",
+            "outline": "#958ea0",
+            "on-primary-container": "#340080",
+            "on-secondary": "#490080",
+            "on-tertiary-fixed": "#25005a",
+            "on-primary": "#3c0091",
+            "tertiary": "#d2bbff",
+            "surface-container-low": "#1c192c",
+            "primary-fixed-dim": "#d0bcff",
+            "surface-container-lowest": "#0f0c1d",
+            "inverse-primary": "#6d3bd7",
+            "surface": "#141123",
+            "tertiary-fixed-dim": "#d2bbff",
+            "on-primary-fixed-variant": "#5516be",
+            "surface-container-high": "#2b273b",
+            "error": "#ffb4ab",
+            "secondary-fixed-dim": "#ddb7ff",
+            "inverse-on-surface": "#312e41",
+            "on-tertiary": "#3f008e",
+            "tertiary-fixed": "#eaddff",
+            "on-background": "#e6dff9",
+            "surface-variant": "#363246",
+            "on-secondary-fixed-variant": "#6900b3",
+            "on-secondary-container": "#d6a9ff",
+            "on-surface": "#e6dff9",
+            "inverse-surface": "#e6dff9",
+            "on-tertiary-fixed-variant": "#5a00c6",
+            "on-primary-fixed": "#23005c",
+            "surface-dim": "#141123",
+            "surface-bright": "#3a374b",
+            "on-secondary-fixed": "#2c0051",
+            "secondary-container": "#6f00be",
+            "on-tertiary-container": "#36007d",
+            "on-error": "#690005",
+            "primary-container": "#a078ff",
+            "surface-tint": "#d0bcff"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "space-md": "1rem",
+            "gutter": "1rem",
+            "space-lg": "1.5rem",
+            "space-xs": "0.25rem",
+            "margin": "1.5rem",
+            "space-sm": "0.5rem",
+            "space-xl": "2rem"
+          },
+          "fontFamily": {
+            "display-lg": ["Spline Sans", "Noto Sans Thai", "sans-serif"],
+            "title-md": ["Spline Sans", "Noto Sans Thai", "sans-serif"],
+            "body-md": ["Spline Sans", "Noto Sans Thai", "sans-serif"],
+            "label-lg": ["Spline Sans", "Noto Sans Thai", "sans-serif"],
+            "headline-md": ["Spline Sans", "Noto Sans Thai", "sans-serif"],
+            "label-sm": ["Spline Sans", "Noto Sans Thai", "sans-serif"],
+            "body-lg": ["Spline Sans", "Noto Sans Thai", "sans-serif"],
+            "display-lg-mobile": ["Spline Sans", "Noto Sans Thai", "sans-serif"],
+            "headline-lg": ["Spline Sans", "Noto Sans Thai", "sans-serif"],
+            "headline-sm": ["Spline Sans", "Noto Sans Thai", "sans-serif"],
+            "title-lg": ["Spline Sans", "Noto Sans Thai", "sans-serif"],
+            "headline-lg-mobile": ["Spline Sans", "Noto Sans Thai", "sans-serif"],
+            "label-md": ["Spline Sans", "Noto Sans Thai", "sans-serif"]
+          },
+          "fontSize": {
+            "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+            "title-md": ["16px", {"lineHeight": "22px", "fontWeight": "600"}],
+            "body-md": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+            "label-lg": ["14px", {"lineHeight": "20px", "letterSpacing": "0.02em", "fontWeight": "600"}],
+            "headline-md": ["24px", {"lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+            "label-sm": ["11px", {"lineHeight": "14px", "letterSpacing": "0.05em", "fontWeight": "500"}],
+            "body-lg": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+            "display-lg-mobile": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+            "headline-lg": ["36px", {"lineHeight": "44px", "letterSpacing": "-0.015em", "fontWeight": "700"}],
+            "headline-sm": ["20px", {"lineHeight": "28px", "fontWeight": "600"}],
+            "title-lg": ["18px", {"lineHeight": "24px", "fontWeight": "600"}],
+            "headline-lg-mobile": ["26px", {"lineHeight": "34px", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+            "label-md": ["12px", {"lineHeight": "16px", "letterSpacing": "0.04em", "fontWeight": "600"}]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    body {
+      font-family: 'Spline Sans', 'Noto Sans Thai', sans-serif;
+    }
+    .neon-glow-btn {
+      box-shadow: 0 0 18px rgba(160, 120, 255, 0.45);
+    }
+    .neon-glow-btn:hover {
+      box-shadow: 0 0 26px rgba(160, 120, 255, 0.7);
+    }
+    .neon-card-active {
+      box-shadow: 0 0 16px rgba(160, 120, 255, 0.35);
+    }
+  </style>
+</head>
+<body class="bg-void-bg text-on-surface min-h-screen flex flex-col antialiased selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopNavBar -->
+<header class="sticky top-0 z-50 w-full bg-surface-container dark:bg-surface-container shadow-lg dark:shadow-lg">
+<div class="max-w-7xl mx-auto px-4 md:px-8 h-16 flex items-center justify-between gap-4">
+<!-- Brand Logo -->
+<a class="flex items-center gap-2.5 shrink-0 active:scale-95 transition-transform duration-150" href="#">
+<div class="w-9 h-9 rounded-lg bg-primary-container flex items-center justify-center shadow-md">
+<span class="material-symbols-outlined text-on-primary-container" style="font-variation-settings: 'FILL' 1;">sports_esports</span>
+</div>
+<span class="font-headline-sm text-headline-sm font-bold text-primary dark:text-primary tracking-tight">Ranking Shop</span>
+</a>
+<!-- Desktop Navigation Links -->
+<nav class="hidden md:flex items-center gap-6">
+<a class="font-label-lg text-label-lg text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-primary transition-colors duration-200" href="index.html">หน้าแรก</a>
+<a class="font-label-lg text-label-lg text-primary dark:text-primary font-bold border-b-2 border-primary dark:border-primary pb-1" href="#">เกม</a>
+<a class="font-label-lg text-label-lg text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-primary transition-colors duration-200" href="#">โปรโมชั่น</a>
+<a class="font-label-lg text-label-lg text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-primary transition-colors duration-200" href="#">ช่วยเหลือ</a>
+</nav>
+<!-- Right Actions: Search, Cart, Login / Register -->
+<div class="flex items-center gap-3">
+<div class="hidden lg:flex items-center bg-void-bg rounded-lg px-3 py-1.5 border border-outline-variant/50 focus-within:border-primary transition-colors">
+<span class="material-symbols-outlined text-on-surface-variant text-[18px] mr-2">search</span>
+<input class="bg-transparent border-none p-0 font-body-md text-body-md text-on-surface placeholder:text-outline focus:ring-0 w-36" placeholder="ค้นหาเกม..." type="text"/>
+</div>
+<button aria-label="Cart" class="relative p-2 rounded-lg text-on-surface-variant hover:text-primary hover:bg-surface-container-high transition-colors duration-200 active:scale-95" type="button">
+<span class="material-symbols-outlined">shopping_cart</span>
+<span class="absolute top-1 right-1 w-2 h-2 rounded-full bg-primary-container"></span>
+</button>
+<a class="hidden sm:inline-flex items-center justify-center px-4 py-2 rounded-lg bg-primary-container text-on-primary-container font-label-lg text-label-lg hover:bg-primary transition-colors duration-200 active:scale-95 neon-glow-btn" href="#">
+          Login / Register
+        </a>
+</div>
+</div>
+</header>
+<!-- Main Content -->
+<main class="flex-1 max-w-7xl w-full mx-auto px-4 md:px-8 py-6 md:py-8">
+<!-- Breadcrumb -->
+<nav aria-label="Breadcrumb" class="flex items-center gap-2 font-body-md text-body-md text-on-surface-variant mb-6">
+<a class="hover:text-primary transition-colors" href="#">หน้าแรก</a>
+<span class="material-symbols-outlined text-[16px] text-outline">chevron_right</span>
+<a class="hover:text-primary transition-colors" href="#">เติมเกมทั้งหมด</a>
+<span class="material-symbols-outlined text-[16px] text-outline">chevron_right</span>
+<span class="text-primary font-semibold">Valorant (VP)</span>
+</nav>
+<!-- Game Banner -->
+<section class="relative overflow-hidden rounded-xl bg-surface-container border border-outline-variant/40 mb-8">
+<div class="absolute inset-0 opacity-25 pointer-events-none">
+<div class="w-full h-full bg-cover bg-center" data-alt="A futuristic dark gamer atmospheric background featuring sleek neon purple geometric HUD lines, subtle glowing tactical grid patterns, and deep obsidian-violet shadows. The mood is high-energy, competitive, and modern esports themed with vibrant purple light trails." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuB-Mvpd8RHsNBt6TdvApVLIN-M_ZDJRTcB7CAnkIwkffLaJ8uP2WVhVIGInpUO31kF_AhlAukI-MdHBMR1Mox1jmUwAvrch3lUSNEXxUiGMWiiffTJRQ6238Hdz1wxbV-0NanZjOLrBD-HF4wH2q8WuXGUEGbwLfi_WIjrldy0nxUv7Du3cwRAnx82FuXvAoSdIEbmq11Y_MYYDyPole4vHNVkOS8Ii8UxKKzOJyW6w')"></div>
+</div>
+<div class="relative z-10 p-6 md:p-8 flex flex-col md:flex-row items-start md:items-center gap-6 bg-gradient-to-r from-void-bg/95 via-surface-container/90 to-surface-container/70">
+<!-- Game Icon -->
+<div class="w-20 h-20 md:w-24 md:h-24 rounded-xl overflow-hidden border-2 border-primary-container/60 shrink-0 shadow-lg neon-card-active bg-void-bg">
+<img class="w-full h-full object-cover" data-alt="A high-contrast dark gamer emblem icon for a tactical first-person shooter, featuring a sharp angular V-shaped geometric symbol glowing in vibrant neon purple against a deep obsidian black background with subtle metallic reflections." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCevcReot8KblLFZxpPX_qmVZJJGDj3kvYA00VyBlYoI4M37I3QFYbWV9ljoC-D0TzNIj0CFhwezv2b3xa1LYTXXl67do1TCar-WhllGOBV95Ira0xQtseyP7Og2rtyfObB6SrZDEmVcL897QziBzCoUwtJqIvdyph8Gf-bvgQMqPig9QBstmDkJXVEwYsxM5ZvWIBPOu1vxO8Co0kFy-89ogTqENlmZeVVsJHBmIb8"/>
+</div>
+<!-- Game Info -->
+<div class="flex-1">
+<div class="flex flex-wrap items-center gap-3 mb-2">
+<h1 class="font-headline-lg-mobile md:font-headline-lg text-headline-lg-mobile md:text-headline-lg text-on-surface">
+              Valorant (VP)
+            </h1>
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-lg bg-primary-container/20 border border-primary text-primary font-label-md text-label-md">
+<span class="material-symbols-outlined text-[15px]" style="font-variation-settings: 'FILL' 1;">verified_user</span>
+              เติมไว ปลอดภัย 100%
+            </span>
+</div>
+<p class="font-body-md md:font-body-lg text-body-md md:text-body-lg text-on-surface-variant max-w-3xl">
+            บริการเติม Valorant Points (VP) ราคาสุดคุ้ม ผ่านระบบ Riot ID อัตโนมัติ เข้าทันทีภายใน 1-3 นาที ตลอด 24 ชั่วโมง
+          </p>
+</div>
+</div>
+</section>
+<!-- 2-Column Layout: Left Steps (8 cols) + Right Summary (4 cols) -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+<!-- Left Column: Steps 1, 2, 3 -->
+<div class="lg:col-span-8 space-y-6">
+<!-- Step 1: Riot ID -->
+<section class="rounded-xl bg-surface-container border border-outline-variant/40 p-5 md:p-6">
+<div class="flex items-center gap-3 mb-4">
+<span class="w-8 h-8 rounded-lg bg-primary-container text-on-primary-container font-title-md text-title-md flex items-center justify-center shrink-0">1</span>
+<h2 class="font-headline-sm text-headline-sm text-on-surface">กรอกข้อมูลบัญชี Valorant (Riot ID)</h2>
+</div>
+<div class="flex flex-col sm:flex-row gap-3 mb-3">
+<div class="flex-1 relative">
+<input class="w-full rounded-lg bg-void-bg border border-outline-variant text-on-surface placeholder:text-outline px-4 py-3 font-body-md text-body-md focus:border-primary focus:ring-1 focus:ring-primary transition-colors" id="riot-id-input" placeholder="กรอก Riot ID ของคุณ (เช่น PlayerName#TH1)" type="text"/>
+</div>
+<button class="px-5 py-3 rounded-lg bg-surface-container-high border border-primary/60 text-primary font-label-lg text-label-lg hover:bg-primary-container hover:text-on-primary-container transition-all duration-200 active:scale-95 shrink-0 flex items-center justify-center gap-2" id="verify-riot-btn" type="button">
+<span class="material-symbols-outlined text-[18px]">fact_check</span>
+              ตรวจสอบ Riot ID
+            </button>
+</div>
+<div class="hidden mb-3 px-3.5 py-2 rounded-lg bg-primary-container/15 border border-primary/40 text-primary font-body-md text-body-md flex items-center gap-2" id="riot-verify-status">
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span id="riot-verify-text">พบบัญชี Riot ID เรียบร้อยแล้ว</span>
+</div>
+<div class="flex items-start gap-2 text-on-surface-variant font-body-md text-body-md bg-void-bg/60 rounded-lg p-3 border border-outline-variant/25">
+<span class="material-symbols-outlined text-primary text-[18px] mt-0.5 shrink-0">info</span>
+<p>วิธีดู Riot ID: เปิดเกม Valorant แล้วนำเมาส์ไปชี้ที่ชื่อโปรไฟล์มุมขวาบน ระบบจะแสดง <span class="text-on-surface font-semibold">ชื่อ#แท็ก</span> (ตัวอย่าง: JettMain#TH1)</p>
+</div>
+</section>
+<!-- Step 2: Select VP Package -->
+<section class="rounded-xl bg-surface-container border border-outline-variant/40 p-5 md:p-6">
+<div class="flex items-center justify-between gap-3 mb-4">
+<div class="flex items-center gap-3">
+<span class="w-8 h-8 rounded-lg bg-primary-container text-on-primary-container font-title-md text-title-md flex items-center justify-center shrink-0">2</span>
+<h2 class="font-headline-sm text-headline-sm text-on-surface">เลือกแพ็กเกจ Valorant Points (VP)</h2>
+</div>
+<span class="hidden sm:inline-flex items-center gap-1 font-label-md text-label-md text-primary">
+<span class="material-symbols-outlined text-[16px]">bolt</span>
+              เข้าทันทีอัตโนมัติ
+            </span>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4" id="package-grid">
+<!-- Package 1 -->
+<button class="vp-card group text-left rounded-xl bg-void-bg border border-outline-variant/40 p-4 hover:border-primary transition-all duration-200 relative overflow-hidden" data-price="139" data-vp="475 VP" type="button">
+<div class="flex items-center justify-between mb-3">
+<span class="w-9 h-9 rounded-lg bg-surface-container-high flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">diamond</span>
+</span>
+<span class="px-2 py-0.5 rounded bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm">คุ้มค่า</span>
+</div>
+<div class="font-title-lg text-title-lg text-on-surface mb-1">475 VP</div>
+<div class="font-headline-sm text-headline-sm text-primary">฿139</div>
+</button>
+<!-- Package 2 (Default Selected - Popular) -->
+<button class="vp-card group text-left rounded-xl bg-primary-container/15 border-2 border-primary p-4 transition-all duration-200 relative overflow-hidden neon-card-active" data-price="279" data-vp="1,000 VP" type="button">
+<div class="flex items-center justify-between mb-3">
+<span class="w-9 h-9 rounded-lg bg-primary-container text-on-primary-container flex items-center justify-center">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">diamond</span>
+</span>
+<span class="px-2.5 py-0.5 rounded-lg bg-primary-container text-on-primary-container font-label-sm text-label-sm">ยอดนิยม</span>
+</div>
+<div class="font-title-lg text-title-lg text-on-surface mb-1">1,000 VP</div>
+<div class="flex items-baseline gap-2">
+<span class="font-headline-sm text-headline-sm text-primary">฿279</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant line-through">฿295</span>
+</div>
+</button>
+<!-- Package 3 -->
+<button class="vp-card group text-left rounded-xl bg-void-bg border border-outline-variant/40 p-4 hover:border-primary transition-all duration-200 relative overflow-hidden" data-price="549" data-vp="2,050 VP" type="button">
+<div class="flex items-center justify-between mb-3">
+<span class="w-9 h-9 rounded-lg bg-surface-container-high flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">diamond</span>
+</span>
+<span class="px-2 py-0.5 rounded bg-primary-container/20 text-primary font-label-sm text-label-sm">+50 โบนัส</span>
+</div>
+<div class="font-title-lg text-title-lg text-on-surface mb-1">2,050 VP</div>
+<div class="font-headline-sm text-headline-sm text-primary">฿549</div>
+</button>
+<!-- Package 4 -->
+<button class="vp-card group text-left rounded-xl bg-void-bg border border-outline-variant/40 p-4 hover:border-primary transition-all duration-200 relative overflow-hidden" data-price="949" data-vp="3,650 VP" type="button">
+<div class="flex items-center justify-between mb-3">
+<span class="w-9 h-9 rounded-lg bg-surface-container-high flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">diamond</span>
+</span>
+<span class="px-2 py-0.5 rounded bg-primary-container/20 text-primary font-label-sm text-label-sm">ลด 5%</span>
+</div>
+<div class="font-title-lg text-title-lg text-on-surface mb-1">3,650 VP</div>
+<div class="font-headline-sm text-headline-sm text-primary">฿949</div>
+</button>
+<!-- Package 5 -->
+<button class="vp-card group text-left rounded-xl bg-void-bg border border-outline-variant/40 p-4 hover:border-primary transition-all duration-200 relative overflow-hidden" data-price="1,390" data-vp="5,350 VP" type="button">
+<div class="flex items-center justify-between mb-3">
+<span class="w-9 h-9 rounded-lg bg-surface-container-high flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">diamond</span>
+</span>
+<span class="px-2 py-0.5 rounded bg-primary-container/20 text-primary font-label-sm text-label-sm">+350 โบนัส</span>
+</div>
+<div class="font-title-lg text-title-lg text-on-surface mb-1">5,350 VP</div>
+<div class="font-headline-sm text-headline-sm text-primary">฿1,390</div>
+</button>
+<!-- Package 6 -->
+<button class="vp-card group text-left rounded-xl bg-void-bg border border-outline-variant/40 p-4 hover:border-primary transition-all duration-200 relative overflow-hidden" data-price="2,790" data-vp="11,000 VP" type="button">
+<div class="flex items-center justify-between mb-3">
+<span class="w-9 h-9 rounded-lg bg-surface-container-high flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">diamond</span>
+</span>
+<span class="px-2 py-0.5 rounded bg-secondary-container text-secondary font-label-sm text-label-sm">แพ็กใหญ่สุดคุ้ม</span>
+</div>
+<div class="font-title-lg text-title-lg text-on-surface mb-1">11,000 VP</div>
+<div class="font-headline-sm text-headline-sm text-primary">฿2,790</div>
+</button>
+</div>
+</section>
+<!-- Step 3: Payment Methods -->
+<section class="rounded-xl bg-surface-container border border-outline-variant/40 p-5 md:p-6">
+<div class="flex items-center gap-3 mb-4">
+<span class="w-8 h-8 rounded-lg bg-primary-container text-on-primary-container font-title-md text-title-md flex items-center justify-center shrink-0">3</span>
+<h2 class="font-headline-sm text-headline-sm text-on-surface">เลือกช่องทางการชำระเงิน</h2>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-3" id="payment-grid">
+<!-- PromptPay QR (Default Selected) -->
+<button class="payment-card text-left rounded-xl bg-primary-container/15 border-2 border-primary p-4 flex items-center gap-3.5 transition-all duration-200 neon-card-active" data-payment="PromptPay QR" type="button">
+<div class="w-11 h-11 rounded-lg bg-primary-container text-on-primary-container flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined">qr_code_scanner</span>
+</div>
+<div class="flex-1 min-w-0">
+<div class="font-title-md text-title-md text-on-surface">PromptPay QR</div>
+<div class="font-body-md text-body-md text-primary truncate">สแกนจ่ายทันที ไม่มีค่าธรรมเนียม</div>
+</div>
+</button>
+<!-- TrueMoney Wallet -->
+<button class="payment-card text-left rounded-xl bg-void-bg border border-outline-variant/40 p-4 flex items-center gap-3.5 hover:border-primary transition-all duration-200" data-payment="TrueMoney Wallet" type="button">
+<div class="w-11 h-11 rounded-lg bg-surface-container-high text-primary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined">account_balance_wallet</span>
+</div>
+<div class="flex-1 min-w-0">
+<div class="font-title-md text-title-md text-on-surface">TrueMoney Wallet</div>
+<div class="font-body-md text-body-md text-on-surface-variant truncate">ตัดเงินอัตโนมัติ รวดเร็ว</div>
+</div>
+</button>
+<!-- Bank Transfer -->
+<button class="payment-card text-left rounded-xl bg-void-bg border border-outline-variant/40 p-4 flex items-center gap-3.5 hover:border-primary transition-all duration-200" data-payment="โอนผ่านธนาคาร" type="button">
+<div class="w-11 h-11 rounded-lg bg-surface-container-high text-primary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined">account_balance</span>
+</div>
+<div class="flex-1 min-w-0">
+<div class="font-title-md text-title-md text-on-surface">โอนผ่านธนาคาร</div>
+<div class="font-body-md text-body-md text-on-surface-variant truncate">รองรับทุกธนาคารชั้นนำ</div>
+</div>
+</button>
+<!-- Credit / Debit Card -->
+<button class="payment-card text-left rounded-xl bg-void-bg border border-outline-variant/40 p-4 flex items-center gap-3.5 hover:border-primary transition-all duration-200" data-payment="บัตรเครดิต / เดบิต" type="button">
+<div class="w-11 h-11 rounded-lg bg-surface-container-high text-primary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined">credit_card</span>
+</div>
+<div class="flex-1 min-w-0">
+<div class="font-title-md text-title-md text-on-surface">บัตรเครดิต / เดบิต</div>
+<div class="font-body-md text-body-md text-on-surface-variant truncate">Visa, Mastercard, JCB</div>
+</div>
+</button>
+</div>
+</section>
+</div>
+<!-- Right Column: Order Summary -->
+<aside class="lg:col-span-4 lg:sticky lg:top-24">
+<div class="rounded-xl bg-surface-container border border-primary/40 p-6 shadow-xl">
+<div class="flex items-center gap-2.5 pb-4 mb-4 border-b border-outline-variant/30">
+<span class="material-symbols-outlined text-primary">receipt_long</span>
+<h2 class="font-headline-sm text-headline-sm text-on-surface">สรุปรายการสั่งซื้อ</h2>
+</div>
+<div class="space-y-3.5 mb-5 font-body-md text-body-md">
+<div class="flex items-center justify-between">
+<span class="text-on-surface-variant">เกม</span>
+<span class="text-on-surface font-semibold">Valorant</span>
+</div>
+<div class="flex items-center justify-between">
+<span class="text-on-surface-variant">แพ็กเกจที่เลือก</span>
+<span class="text-primary font-semibold" id="summary-package">1,000 VP</span>
+</div>
+<div class="flex items-center justify-between">
+<span class="text-on-surface-variant">ช่องทางชำระเงิน</span>
+<span class="text-on-surface font-semibold" id="summary-payment">PromptPay QR</span>
+</div>
+</div>
+<!-- Promo Code -->
+<div class="mb-5">
+<label class="block font-label-md text-label-md text-on-surface-variant mb-2" for="promo-code">โค้ดส่วนลด (ถ้ามี)</label>
+<div class="flex gap-2">
+<input class="flex-1 rounded-lg bg-void-bg border border-outline-variant text-on-surface placeholder:text-outline px-3 py-2 font-body-md text-body-md focus:border-primary focus:ring-1 focus:ring-primary" id="promo-code" placeholder="กรอกโค้ดส่วนลด" type="text"/>
+<button class="px-3.5 py-2 rounded-lg bg-surface-container-high border border-outline-variant text-on-surface font-label-md text-label-md hover:border-primary hover:text-primary transition-colors" type="button">
+                ใช้โค้ด
+              </button>
+</div>
+</div>
+<!-- Total -->
+<div class="pt-4 mb-5 border-t border-outline-variant/30 flex items-center justify-between">
+<span class="font-title-md text-title-md text-on-surface">ยอดรวมทั้งหมด</span>
+<span class="font-headline-md text-headline-md text-primary font-bold" id="summary-total">฿279</span>
+</div>
+<!-- Checkout Button -->
+<button class="w-full py-3.5 px-4 rounded-lg bg-primary-container text-on-primary-container font-label-lg text-label-lg hover:bg-primary transition-all duration-200 active:scale-95 neon-glow-btn flex items-center justify-center gap-2" type="button">
+<span class="material-symbols-outlined text-[20px]">lock</span>
+            ยืนยันการสั่งซื้อ / ชำระเงิน
+          </button>
+<p class="mt-3 text-center font-label-sm text-label-sm text-on-surface-variant">
+            ระบบจะจัดส่ง VP เข้าบัญชี Riot ID ของคุณทันทีหลังชำระเงิน
+          </p>
+</div>
+</aside>
+</div>
+</main>
+<!-- Footer -->
+<footer class="w-full bg-surface-container dark:bg-surface-container mt-12">
+<div class="max-w-7xl mx-auto px-4 md:px-8 py-8 flex flex-col md:flex-row justify-between items-center gap-4">
+<div class="flex flex-col sm:flex-row items-center gap-3 text-center sm:text-left">
+<span class="text-xl font-headline font-bold text-primary dark:text-primary">Ranking Shop</span>
+<p class="font-body-md text-body-md text-on-surface-variant dark:text-on-surface-variant">
+          © 2025 Ranking Shop. All rights reserved. Payment methods: PromptPay, TrueMoney Wallet, Bank Transfer.
+        </p>
+</div>
+<div class="flex flex-wrap justify-center items-center gap-6">
+<a class="font-label-lg text-label-lg text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-primary transition-colors duration-200" href="#">About Us</a>
+<a class="font-label-lg text-label-lg text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-primary transition-colors duration-200" href="#">Terms of Service</a>
+<a class="font-label-lg text-label-lg text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-primary transition-colors duration-200" href="#">Privacy Policy</a>
+<a class="font-label-lg text-label-lg text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-primary transition-colors duration-200" href="#">Contact Support</a>
+</div>
+</div>
+</footer>
+<script>
+    // Interactive VP Package Selection
+    const vpCards = document.querySelectorAll('.vp-card');
+    const summaryPackage = document.getElementById('summary-package');
+    const summaryTotal = document.getElementById('summary-total');
+
+    vpCards.forEach(card => {
+      card.addEventListener('click', () => {
+        vpCards.forEach(c => {
+          c.classList.remove('bg-primary-container/15', 'border-2', 'border-primary', 'neon-card-active');
+          c.classList.add('bg-void-bg', 'border', 'border-outline-variant/40');
+        });
+        card.classList.remove('bg-void-bg', 'border', 'border-outline-variant/40');
+        card.classList.add('bg-primary-container/15', 'border-2', 'border-primary', 'neon-card-active');
+
+        summaryPackage.textContent = card.dataset.vp;
+        summaryTotal.textContent = '฿' + card.dataset.price;
+      });
+    });
+
+    // Interactive Payment Method Selection
+    const paymentCards = document.querySelectorAll('.payment-card');
+    const summaryPayment = document.getElementById('summary-payment');
+
+    paymentCards.forEach(card => {
+      card.addEventListener('click', () => {
+        paymentCards.forEach(c => {
+          c.classList.remove('bg-primary-container/15', 'border-2', 'border-primary', 'neon-card-active');
+          c.classList.add('bg-void-bg', 'border', 'border-outline-variant/40');
+        });
+        card.classList.remove('bg-void-bg', 'border', 'border-outline-variant/40');
+        card.classList.add('bg-primary-container/15', 'border-2', 'border-primary', 'neon-card-active');
+
+        summaryPayment.textContent = card.dataset.payment;
+      });
+    });
+
+    // Interactive Riot ID Verification
+    const verifyBtn = document.getElementById('verify-riot-btn');
+    const riotInput = document.getElementById('riot-id-input');
+    const verifyStatus = document.getElementById('riot-verify-status');
+    const verifyText = document.getElementById('riot-verify-text');
+
+    verifyBtn.addEventListener('click', () => {
+      const val = riotInput.value.trim();
+      verifyStatus.classList.remove('hidden');
+      if (val && val.includes('#')) {
+        verifyText.textContent = `พบบัญชี Riot ID "${val}" พร้อมรับ VP ทันที`;
+      } else {
+        verifyText.textContent = 'กรุณากรอก Riot ID ให้ถูกต้องในรูปแบบ ชื่อ#แท็ก (เช่น PlayerName#TH1)';
+      }
+    });
+  </script>
+</body></html>

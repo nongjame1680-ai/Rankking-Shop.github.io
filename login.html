@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="th"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>เข้าสู่ระบบ - Ranking Shop</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@400;500;600;700&amp;family=Spline+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "surface-container-lowest": "#0f0c1d",
+            "void-bg": "#0B0914",
+            "on-secondary-fixed": "#2c0051",
+            "outline": "#958ea0",
+            "primary-fixed-dim": "#d0bcff",
+            "error": "#ffb4ab",
+            "surface-variant": "#363246",
+            "on-secondary-fixed-variant": "#6900b3",
+            "tertiary-fixed": "#eaddff",
+            "on-primary-fixed": "#23005c",
+            "outline-variant": "#494454",
+            "secondary-fixed-dim": "#ddb7ff",
+            "surface-container": "#201d30",
+            "on-tertiary-fixed": "#25005a",
+            "on-secondary-container": "#d6a9ff",
+            "on-tertiary-fixed-variant": "#5a00c6",
+            "on-secondary": "#490080",
+            "on-surface-variant": "#cbc3d7",
+            "error-container": "#93000a",
+            "inverse-primary": "#6d3bd7",
+            "primary": "#d0bcff",
+            "on-primary-container": "#340080",
+            "on-error-container": "#ffdad6",
+            "inverse-surface": "#e6dff9",
+            "primary-container": "#a078ff",
+            "on-tertiary-container": "#36007d",
+            "on-surface": "#e6dff9",
+            "inverse-on-surface": "#312e41",
+            "on-primary-fixed-variant": "#5516be",
+            "surface-dim": "#141123",
+            "surface": "#141123",
+            "secondary-container": "#6f00be",
+            "tertiary-container": "#a476ff",
+            "surface-tint": "#d0bcff",
+            "surface-container-high": "#2b273b",
+            "tertiary-fixed-dim": "#d2bbff",
+            "surface-bright": "#3a374b",
+            "surface-container-highest": "#363246",
+            "secondary": "#ddb7ff",
+            "tertiary": "#d2bbff",
+            "on-tertiary": "#3f008e",
+            "on-background": "#e6dff9",
+            "on-error": "#690005",
+            "primary-fixed": "#e9ddff",
+            "background": "#141123",
+            "surface-container-low": "#1c192c",
+            "secondary-fixed": "#f0dbff",
+            "on-primary": "#3c0091"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "space-lg": "1.5rem",
+            "gutter": "1rem",
+            "margin": "1.5rem",
+            "space-xl": "2rem",
+            "space-md": "1rem",
+            "space-sm": "0.5rem",
+            "space-xs": "0.25rem"
+          },
+          "fontFamily": {
+            "headline-lg-mobile": ["Spline Sans", "Noto Sans Thai"],
+            "body-lg": ["Spline Sans", "Noto Sans Thai"],
+            "headline-lg": ["Spline Sans", "Noto Sans Thai"],
+            "label-md": ["Spline Sans", "Noto Sans Thai"],
+            "display-lg-mobile": ["Spline Sans", "Noto Sans Thai"],
+            "headline-sm": ["Spline Sans", "Noto Sans Thai"],
+            "title-md": ["Spline Sans", "Noto Sans Thai"],
+            "title-lg": ["Spline Sans", "Noto Sans Thai"],
+            "display-lg": ["Spline Sans", "Noto Sans Thai"],
+            "label-lg": ["Spline Sans", "Noto Sans Thai"],
+            "headline-md": ["Spline Sans", "Noto Sans Thai"],
+            "label-sm": ["Spline Sans", "Noto Sans Thai"],
+            "body-md": ["Spline Sans", "Noto Sans Thai"]
+          },
+          "fontSize": {
+            "headline-lg-mobile": ["26px", { "lineHeight": "34px", "letterSpacing": "-0.01em", "fontWeight": "700" }],
+            "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+            "headline-lg": ["36px", { "lineHeight": "44px", "letterSpacing": "-0.015em", "fontWeight": "700" }],
+            "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.04em", "fontWeight": "600" }],
+            "display-lg-mobile": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+            "headline-sm": ["20px", { "lineHeight": "28px", "fontWeight": "600" }],
+            "title-md": ["16px", { "lineHeight": "22px", "fontWeight": "600" }],
+            "title-lg": ["18px", { "lineHeight": "24px", "fontWeight": "600" }],
+            "display-lg": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+            "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.02em", "fontWeight": "600" }],
+            "headline-md": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+            "label-sm": ["11px", { "lineHeight": "14px", "letterSpacing": "0.05em", "fontWeight": "500" }],
+            "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    body {
+      font-family: 'Spline Sans', 'Noto Sans Thai', sans-serif;
+    }
+    .neon-card-glow {
+      box-shadow: 0 0 32px rgba(160, 120, 255, 0.14), 0 8px 24px rgba(11, 9, 20, 0.65);
+    }
+    .neon-btn-glow {
+      box-shadow: 0 0 18px rgba(160, 120, 255, 0.45);
+    }
+    .neon-btn-glow:hover {
+      box-shadow: 0 0 24px rgba(160, 120, 255, 0.65);
+    }
+    .neon-input-focus:focus {
+      box-shadow: 0 0 0 2px rgba(160, 120, 255, 0.35);
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface min-h-screen flex flex-col antialiased selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopNavBar -->
+<header class="sticky top-0 z-50 w-full bg-surface-container dark:bg-surface-container shadow-lg dark:shadow-lg">
+<div class="max-w-7xl mx-auto px-4 md:px-8 h-16 flex items-center justify-between gap-4">
+<!-- Brand Logo -->
+<a class="flex items-center gap-2 font-headline-sm text-headline-sm font-bold text-primary dark:text-primary tracking-tight active:scale-95 transition-transform duration-150" href="#">
+<span class="material-symbols-outlined text-primary-container" style="font-variation-settings: 'FILL' 1;">stadia_controller</span>
+<span>Ranking Shop</span>
+</a>
+<!-- Desktop Navigation Links -->
+<nav class="hidden md:flex items-center gap-6">
+<a class="text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-primary transition-colors duration-200 font-label-lg text-label-lg" href="index.html">หน้าแรก</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-primary transition-colors duration-200 font-label-lg text-label-lg" href="#">เกม</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-primary transition-colors duration-200 font-label-lg text-label-lg" href="#">โปรโมชั่น</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-primary transition-colors duration-200 font-label-lg text-label-lg" href="#">ช่วยเหลือ</a>
+</nav>
+<!-- Right Actions: Search Bar, Cart, Login / Register -->
+<div class="flex items-center gap-3">
+<!-- Search Bar (on_right) -->
+<div class="hidden lg:flex items-center bg-void-bg border border-outline-variant/40 rounded-lg px-3 py-1.5 focus-within:border-primary-container transition-colors">
+<span class="material-symbols-outlined text-on-surface-variant text-base mr-2">search</span>
+<input class="bg-transparent border-none p-0 text-body-md font-body-md text-on-surface placeholder-outline focus:ring-0 w-36 xl:w-44" placeholder="Search games..." type="text"/>
+</div>
+<!-- Trailing Icon Action: shopping_cart -->
+<button aria-label="Shopping Cart" class="p-2 rounded-lg text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-primary hover:bg-surface-container-high transition-colors duration-200 active:scale-95" type="button">
+<span class="material-symbols-outlined">shopping_cart</span>
+</button>
+<!-- Trailing Primary Action -->
+<a class="hidden sm:inline-flex items-center justify-center px-4 py-2 rounded-lg bg-primary-container text-on-primary-container font-label-lg text-label-lg font-bold hover:bg-primary transition-colors duration-200 active:scale-95" href="#">
+          Login / Register
+        </a>
+</div>
+</div>
+</header>
+<!-- Main Content: Centered Login Card -->
+<main class="flex-1 relative flex items-center justify-center px-4 py-12 md:py-16 overflow-hidden">
+<!-- Ambient Obsidian Pulse Background Glows -->
+<div class="pointer-events-none absolute -top-24 left-1/2 -translate-x-1/2 w-96 h-96 rounded-full bg-primary-container/15 blur-3xl"></div>
+<div class="pointer-events-none absolute bottom-0 right-1/4 w-72 h-72 rounded-full bg-secondary-container/20 blur-3xl"></div>
+<!-- Login Card -->
+<section class="relative w-full max-w-md bg-surface-container-low border border-primary-container/25 rounded-xl p-6 sm:p-8 neon-card-glow backdrop-blur-sm">
+<!-- Card Header -->
+<div class="text-center mb-8">
+<div class="inline-flex items-center justify-center w-12 h-12 rounded-xl bg-surface-container-high border border-primary-container/30 text-primary mb-4">
+<span class="material-symbols-outlined text-2xl" style="font-variation-settings: 'FILL' 1;">bolt</span>
+</div>
+<h1 class="font-headline-md text-headline-md text-on-surface mb-2">
+          เข้าสู่ระบบ Ranking Shop
+        </h1>
+<p class="font-body-md text-body-md text-on-surface-variant">
+          ยินดีต้อนรับกลับมา! เข้าสู่ระบบเพื่อเติมเกมและเช็คประวัติการสั่งซื้อ
+        </p>
+</div>
+<!-- Login Form -->
+<form class="space-y-5" id="loginForm" onsubmit="handleLogin(event)">
+<!-- Email / Username -->
+<div>
+<label class="block font-label-lg text-label-lg text-on-surface mb-2" for="identifier">
+            อีเมล หรือ ชื่อผู้ใช้งาน
+          </label>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-3.5 top-1/2 -translate-y-1/2 text-outline text-xl pointer-events-none">person</span>
+<input class="w-full bg-void-bg border border-outline-variant/60 rounded-lg pl-11 pr-4 py-3 font-body-md text-body-md text-on-surface placeholder-outline/70 focus:border-primary-container focus:ring-0 neon-input-focus transition-all duration-200" id="identifier" name="identifier" placeholder="กรอกอีเมล หรือ ชื่อผู้ใช้งานของคุณ" required="" type="text"/>
+</div>
+</div>
+<!-- Password -->
+<div>
+<label class="block font-label-lg text-label-lg text-on-surface mb-2" for="password">
+            รหัสผ่าน
+          </label>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-3.5 top-1/2 -translate-y-1/2 text-outline text-xl pointer-events-none">lock</span>
+<input class="w-full bg-void-bg border border-outline-variant/60 rounded-lg pl-11 pr-11 py-3 font-body-md text-body-md text-on-surface placeholder-outline/70 focus:border-primary-container focus:ring-0 neon-input-focus transition-all duration-200" id="password" name="password" placeholder="กรอกรหัสผ่านของคุณ" required="" type="password"/>
+<button aria-label="แสดงหรือซ่อนรหัสผ่าน" class="absolute right-3 top-1/2 -translate-y-1/2 p-1 text-outline hover:text-primary transition-colors" id="togglePasswordBtn" type="button">
+<span class="material-symbols-outlined text-xl" id="togglePasswordIcon">visibility</span>
+</button>
+</div>
+</div>
+<!-- Remember Me & Forgot Password -->
+<div class="flex items-center justify-between gap-2 pt-1">
+<label class="inline-flex items-center gap-2.5 cursor-pointer select-none">
+<input class="w-4 h-4 rounded bg-void-bg border-outline text-primary-container focus:ring-primary-container/40 focus:ring-offset-0" id="rememberMe" type="checkbox"/>
+<span class="font-body-md text-body-md text-on-surface-variant">จดจำฉันไว้ในระบบ</span>
+</label>
+<a class="font-label-lg text-label-lg text-primary hover:text-primary-fixed transition-colors" href="#">
+            ลืมรหัสผ่าน?
+          </a>
+</div>
+<!-- Primary Submit Button -->
+<button class="w-full py-3 px-4 rounded-lg bg-primary-container hover:bg-primary text-on-primary-container font-label-lg text-label-lg font-bold neon-btn-glow transition-all duration-200 active:scale-95 flex items-center justify-center gap-2" type="submit">
+<span>เข้าสู่ระบบ</span>
+<span class="material-symbols-outlined text-lg">login</span>
+</button>
+</form>
+<!-- Divider -->
+<div class="relative my-7">
+<div class="absolute inset-0 flex items-center">
+<div class="w-full border-t border-outline-variant/40"></div>
+</div>
+<div class="relative flex justify-center">
+<span class="bg-surface-container-low px-3 font-label-md text-label-md text-outline">
+            หรือเข้าสู่ระบบด่วนด้วย
+          </span>
+</div>
+</div>
+<!-- Social Login Buttons -->
+<div class="grid grid-cols-3 gap-3">
+<!-- Google -->
+<button class="flex items-center justify-center gap-2 py-2.5 px-3 rounded-lg bg-surface-container border border-outline-variant/50 hover:border-primary-container hover:bg-surface-container-high text-on-surface font-label-md text-label-md transition-all duration-200 active:scale-95" type="button">
+<svg aria-hidden="true" class="w-4 h-4 shrink-0" viewbox="0 0 24 24">
+<path d="M12 5c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 1.09 14.97 0 12 0 7.39 0 3.41 2.65 1.48 6.51l3.66 2.84C6.01 6.72 8.76 5 12 5z" fill="#EA4335"></path>
+<path d="M23.49 12.27c0-.79-.07-1.54-.19-2.27H12v4.51h6.47c-.29 1.48-1.14 2.73-2.4 3.58l3.71 2.88c2.17-2 3.71-4.95 3.71-8.7z" fill="#4285F4"></path>
+<path d="M5.14 14.65c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09L1.48 7.63C.54 9.5 0 11.61 0 12.56s.54 3.06 1.48 4.93l3.66-2.84z" fill="#FBBC05"></path>
+<path d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.71-2.88c-1.08.72-2.45 1.16-4.22 1.16-3.24 0-5.99-1.72-7.86-4.35L1.48 17.86C3.41 21.72 7.39 24 12 24z" fill="#34A853"></path>
+</svg>
+<span>Google</span>
+</button>
+<!-- Discord -->
+<button class="flex items-center justify-center gap-2 py-2.5 px-3 rounded-lg bg-surface-container border border-outline-variant/50 hover:border-primary-container hover:bg-surface-container-high text-on-surface font-label-md text-label-md transition-all duration-200 active:scale-95" type="button">
+<svg aria-hidden="true" class="w-4 h-4 shrink-0 text-primary" fill="currentColor" viewbox="0 0 24 24">
+<path d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994.021-.041.001-.09-.041-.106a13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.028zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"></path>
+</svg>
+<span>Discord</span>
+</button>
+<!-- Line -->
+<button class="flex items-center justify-center gap-2 py-2.5 px-3 rounded-lg bg-surface-container border border-outline-variant/50 hover:border-primary-container hover:bg-surface-container-high text-on-surface font-label-md text-label-md transition-all duration-200 active:scale-95" type="button">
+<span class="material-symbols-outlined text-base text-secondary">chat_bubble</span>
+<span>Line</span>
+</button>
+</div>
+<!-- Register Link -->
+<p class="mt-7 text-center font-body-md text-body-md text-on-surface-variant">
+        ยังไม่มีบัญชี?
+        <a class="font-label-lg text-label-lg text-primary hover:text-primary-fixed transition-colors ml-1" href="#">
+          สมัครสมาชิกเลย
+        </a>
+</p>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full bg-surface-container dark:bg-surface-container">
+<div class="max-w-7xl mx-auto px-4 md:px-8 py-8 flex flex-col md:flex-row justify-between items-center gap-4">
+<div class="text-center md:text-left">
+<p class="font-body-md text-body-md text-on-surface-variant">
+          © 2025 Ranking Shop. All rights reserved. Payment methods: PromptPay, TrueMoney Wallet, Bank Transfer.
+        </p>
+</div>
+<div class="flex flex-wrap justify-center items-center gap-6">
+<a class="font-label-lg text-label-lg text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-primary transition-colors duration-200" href="#">About Us</a>
+<a class="font-label-lg text-label-lg text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-primary transition-colors duration-200" href="#">Terms of Service</a>
+<a class="font-label-lg text-label-lg text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-primary transition-colors duration-200" href="#">Privacy Policy</a>
+<a class="font-label-lg text-label-lg text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-primary transition-colors duration-200" href="#">Contact Support</a>
+</div>
+</div>
+</footer>
+<script>
+    // Toggle password visibility
+    const passwordInput = document.getElementById('password');
+    const togglePasswordBtn = document.getElementById('togglePasswordBtn');
+    const togglePasswordIcon = document.getElementById('togglePasswordIcon');
+
+    togglePasswordBtn.addEventListener('click', () => {
+      const isPassword = passwordInput.getAttribute('type') === 'password';
+      passwordInput.setAttribute('type', isPassword ? 'text' : 'password');
+      togglePasswordIcon.textContent = isPassword ? 'visibility_off' : 'visibility';
+    });
+
+    // Lightweight form submission feedback
+    function handleLogin(event) {
+      event.preventDefault();
+      const submitBtn = event.target.querySelector('button[type="submit"]');
+      const originalContent = submitBtn.innerHTML;
+      submitBtn.disabled = true;
+      submitBtn.innerHTML = '<span>กำลังเข้าสู่ระบบ...</span>';
+      setTimeout(() => {
+        submitBtn.disabled = false;
+        submitBtn.innerHTML = originalContent;
+      }, 1200);
+    }
+  </script>
+</body></html>

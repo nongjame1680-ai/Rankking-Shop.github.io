@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="th"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Roblox (Robux)  - Ranking Shop</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@400;500;600;700;800&amp;family=Spline+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#8B5CF6",
+            "background-light": "#f5f6f8",
+            "background-dark": "#141123",
+          },
+          fontFamily: {
+            "display": ["Spline Sans", "Noto Sans Thai", "sans-serif"],
+            "sans": ["Spline Sans", "Noto Sans Thai", "sans-serif"]
+          },
+          borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+        },
+      },
+    }
+  </script>
+<style>
+    body {
+      font-family: 'Spline Sans', 'Noto Sans Thai', sans-serif;
+    }
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+    .glow-primary {
+      box-shadow: 0 0 24px -4px rgba(139, 92, 246, 0.45);
+    }
+    .glow-primary-sm {
+      box-shadow: 0 0 14px -2px rgba(139, 92, 246, 0.35);
+    }
+  </style>
+</head>
+<body class="bg-background-dark text-white min-h-screen flex flex-col antialiased selection:bg-primary selection:text-white">
+<!-- TopNavBar -->
+<header class="sticky top-0 z-50 w-full bg-background-dark/90 backdrop-blur-md shadow-lg border-b border-[#2E284D]/60">
+<div class="max-w-7xl mx-auto px-4 md:px-8 h-16 flex items-center justify-between gap-4">
+<!-- Brand Logo -->
+<a class="flex items-center gap-2.5 shrink-0" href="#">
+<div class="w-9 h-9 rounded-lg bg-primary flex items-center justify-center glow-primary-sm">
+<span class="material-symbols-outlined text-white text-xl" style="font-variation-settings: 'FILL' 1;">stadia_controller</span>
+</div>
+<span class="text-xl font-display font-bold tracking-tight text-primary">Ranking Shop </span>
+</a>
+<!-- Navigation Links (Desktop) -->
+<nav class="hidden lg:flex items-center gap-7">
+<a class="text-sm font-medium text-slate-300 hover:text-primary transition-colors duration-200" href="index.html">หน้าแรก</a>
+<a class="text-sm font-bold text-primary border-b-2 border-primary pb-1 transition-colors duration-200" href="#">เกม</a>
+<a class="text-sm font-medium text-slate-300 hover:text-primary transition-colors duration-200" href="#">โปรโมชั่น</a>
+<a class="text-sm font-medium text-slate-300 hover:text-primary transition-colors duration-200" href="#">ช่วยเหลือ</a>
+</nav>
+<!-- Right Actions: Search, Cart, Login/Register -->
+<div class="flex items-center gap-3">
+<div class="hidden md:flex items-center bg-[#0F0C1D]/90 border border-[#2E284D] rounded-lg px-3 py-1.5 w-56 focus-within:border-primary transition-colors">
+<span class="material-symbols-outlined text-slate-400 text-lg mr-2">search</span>
+<input class="bg-transparent border-none p-0 text-sm text-white placeholder-slate-400 focus:ring-0 w-full" placeholder="ค้นหาเกม..." type="text"/>
+</div>
+<button aria-label="Cart" class="relative p-2 rounded-lg bg-[#0F0C1D]/80 border border-[#2E284D] text-slate-300 hover:text-primary hover:border-primary/50 transition-colors active:scale-95" type="button">
+<span class="material-symbols-outlined text-xl">shopping_cart</span>
+<span class="absolute -top-1 -right-1 w-4 h-4 rounded-full bg-primary text-[10px] font-bold flex items-center justify-center text-white">1</span>
+</button>
+<a class="hidden sm:inline-flex items-center justify-center px-4 py-2 rounded-lg bg-primary text-white text-sm font-semibold hover:bg-primary/90 transition-all glow-primary-sm active:scale-95" href="#">
+          Login / Register
+        </a>
+</div>
+</div>
+</header>
+<!-- Main Content -->
+<main class="flex-1 max-w-7xl w-full mx-auto px-4 md:px-8 py-8">
+<!-- Breadcrumb -->
+<div class="flex items-center gap-2 text-xs text-slate-400 mb-6">
+<a class="hover:text-primary transition-colors" href="#">หน้าแรก</a>
+<span class="material-symbols-outlined text-sm">chevron_right</span>
+<a class="hover:text-primary transition-colors" href="#">เติมเกมทั้งหมด</a>
+<span class="material-symbols-outlined text-sm">chevron_right</span>
+<span class="text-primary font-medium">Roblox (Robux)</span>
+</div>
+<!-- Game Header / Banner -->
+<section class="relative rounded-xl overflow-hidden bg-[#1C192C]/80 border border-[#2E284D]/80 mb-8 shadow-xl">
+<!-- Background Banner Image -->
+<div class="h-44 md:h-56 w-full bg-cover bg-center relative" data-alt="A vibrant, futuristic dark gamer aesthetic banner inspired by Roblox blocky worlds, featuring glowing neon blue and deep midnight blue geometric structures, floating digital cubes, and dynamic light trails in a sleek dark-mode environment." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAKUmLpyBPwIheFcjzvNx2fGZEErePaGyiRqFKiBHT_annPXHE0qiYPl0c7l7Loa11ea8IFacGi37iKxjOnohwkF7WA0g9aOHv0SN_0fCZ0ZEJg6G02wm3ghUKkpmhu5KV3_yWlzZig2d3MPIUIN_0ngkaoNg6udaVrxcNdvrY0OBOCqAsITLndHs_fKbYKw99U02brLmeQ4DV0AOSNo5SmOQxeKt-cdn855xgSxCJU')">
+<div class="absolute inset-0 bg-gradient-to-t from-background-dark via-background-dark/70 to-transparent"></div>
+<div class="absolute inset-0 bg-gradient-to-r from-background-dark/90 via-background-dark/40 to-transparent"></div>
+</div>
+<!-- Game Info Overlay -->
+<div class="relative px-6 pb-6 -mt-16 md:-mt-20 flex flex-col md:flex-row md:items-end gap-5">
+<div class="w-24 h-24 md:w-28 md:h-28 rounded-xl overflow-hidden border-2 border-primary/70 bg-[#1C192C] shrink-0 glow-primary">
+<img class="w-full h-full object-cover" data-alt="A sleek, modern dark-mode game icon for Roblox featuring a metallic silver and glowing electric blue tilted square emblem against a deep midnight blue background with subtle neon grid reflections." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDgdm7V-UgPnRsG5pj2ymi4sr2lx3M46Cor_QiydZSReYJvbqSiGbEEmUrjP2XLbKgexR9GwKaI9RXtD8RO0I_Zisa2H4DEdCZaORxMQWVclvaQi3mFn4D_kaPhlGEwd_j6hcggZABxRm0_r35fHIqu5i_pv1IGPsbBSgERtzuu-W7P_PyaFgxPievv96cXzzhIml33hbrXDkqXtWrMdgypNT2jkTQxJxbLgFE8qFcI"/>
+</div>
+<div class="flex-1">
+<div class="flex flex-wrap items-center gap-3 mb-2">
+<h1 class="text-2xl md:text-3xl font-display font-bold text-white tracking-tight">Roblox (Robux)</h1>
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-primary/15 border border-primary/40 text-primary text-xs font-semibold">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">verified</span>
+              เติมไว ปลอดภัย 100%
+            </span>
+</div>
+<p class="text-sm text-slate-300 max-w-2xl leading-relaxed">
+            บริการเติม Robux ราคาสุดคุ้ม รองรับทั้งแบบ <span class="text-white font-medium">ID-Pass</span> และ <span class="text-white font-medium">Gift Card / Gamepass</span> เข้าไวภายใน 1-5 นาที ตลอด 24 ชั่วโมง พร้อมระบบตรวจสอบบัญชีอัตโนมัติ
+          </p>
+</div>
+</div>
+</section>
+<!-- 2-Column Layout -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+<!-- Left Column: Top-Up Steps (8 cols) -->
+<div class="lg:col-span-8 space-y-6">
+<!-- Step 1: Account Information -->
+<section class="rounded-xl bg-[#1C192C]/70 border border-[#2E284D] p-6 shadow-lg">
+<div class="flex items-center gap-3 mb-5">
+<div class="w-8 h-8 rounded-lg bg-primary text-white font-bold flex items-center justify-center text-sm glow-primary-sm">1</div>
+<h2 class="text-lg font-bold text-white">กรอกข้อมูลบัญชี Roblox</h2>
+</div>
+<!-- Top-up Method Tabs -->
+<div class="grid grid-cols-2 gap-3 mb-5">
+<button class="method-tab flex items-center justify-center gap-2 py-2.5 px-4 rounded-lg border border-primary bg-primary/15 text-primary font-semibold text-sm transition-all" id="tab-gamepass" onclick="selectMethod('gamepass')" type="button">
+<span class="material-symbols-outlined text-lg">link</span>
+              แบบ Gamepass / ชื่อผู้ใช้
+            </button>
+<button class="method-tab flex items-center justify-center gap-2 py-2.5 px-4 rounded-lg border border-[#2E284D] bg-[#0F0C1D]/60 text-slate-400 hover:text-white hover:border-primary/40 font-medium text-sm transition-all" id="tab-idpass" onclick="selectMethod('idpass')" type="button">
+<span class="material-symbols-outlined text-lg">key</span>
+              แบบ ID-Pass (VIP)
+            </button>
+</div>
+<div class="space-y-4">
+<div>
+<label class="block text-sm font-medium text-slate-300 mb-2" for="roblox-username">
+                ชื่อผู้ใช้ Roblox (Username) หรือ ลิงก์ Gamepass
+              </label>
+<div class="flex flex-col sm:flex-row gap-3">
+<div class="relative flex-1">
+<span class="material-symbols-outlined absolute left-3.5 top-1/2 -translate-y-1/2 text-slate-400 text-lg">person</span>
+<input class="w-full bg-[#0F0C1D]/80 border border-[#2E284D] rounded-lg pl-10 pr-4 py-2.5 text-sm text-white placeholder-slate-500 focus:border-primary focus:ring-1 focus:ring-primary transition-colors" id="roblox-username" placeholder="เช่น GamerTH_99 หรือ https://www.roblox.com/game-pass/..." type="text"/>
+</div>
+<button class="px-5 py-2.5 rounded-lg bg-primary hover:bg-primary/90 text-white text-sm font-semibold transition-all glow-primary-sm active:scale-95 shrink-0 flex items-center justify-center gap-2" onclick="verifyUsername()" type="button">
+<span class="material-symbols-outlined text-lg">manage_search</span>
+                  ตรวจสอบชื่อผู้ใช้
+                </button>
+</div>
+</div>
+<!-- Verification Result Box (Hidden by default) -->
+<div class="hidden items-center gap-3 p-3.5 rounded-lg bg-primary/10 border border-primary/30" id="verify-result">
+<div class="w-10 h-10 rounded-full bg-primary/20 flex items-center justify-center text-primary shrink-0">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+</div>
+<div class="flex-1 min-w-0">
+<p class="text-sm font-semibold text-white truncate" id="verified-name">GamerTH_99</p>
+<p class="text-xs text-slate-300">พบบัญชี Roblox เรียบร้อยแล้ว พร้อมสำหรับการเติมเงิน</p>
+</div>
+</div>
+<div class="flex items-start gap-2.5 p-3 rounded-lg bg-[#0F0C1D]/60 border border-[#2E284D]/80 text-xs text-slate-400">
+<span class="material-symbols-outlined text-primary text-base shrink-0 mt-0.5">info</span>
+<p>คำแนะนำ: กรุณาตรวจสอบตัวสะกดของ Username ให้ถูกต้อง หรือตั้งค่าราคา Gamepass ให้ตรงกับแพ็กเกจที่เลือก (ระบบจะคำนวณภาษี 30% ของ Roblox ให้อัตโนมัติ)</p>
+</div>
+</div>
+</section>
+<!-- Step 2: Select Robux Package -->
+<section class="rounded-xl bg-[#1C192C]/70 border border-[#2E284D] p-6 shadow-lg">
+<div class="flex items-center justify-between mb-5">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-lg bg-primary text-white font-bold flex items-center justify-center text-sm glow-primary-sm">2</div>
+<h2 class="text-lg font-bold text-white">เลือกแพ็กเกจ Robux</h2>
+</div>
+<span class="text-xs text-primary font-medium bg-primary/10 px-2.5 py-1 rounded-full border border-primary/30">ราคาพิเศษสำหรับสมาชิก</span>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-3.5" id="package-grid">
+<!-- Package 1 -->
+<button class="package-card group relative text-left p-4 rounded-xl bg-[#0F0C1D]/70 border border-[#2E284D] hover:border-primary/60 transition-all active:scale-[0.98]" onclick="selectPackage(this, '400 Robux', 159)" type="button">
+<div class="flex items-center justify-between mb-2">
+<span class="material-symbols-outlined text-primary text-2xl" style="font-variation-settings: 'FILL' 1;">toll</span>
+<span class="text-[11px] font-semibold px-2 py-0.5 rounded bg-[#2E284D]/60 text-slate-300">เริ่มต้น</span>
+</div>
+<p class="text-base font-bold text-white">400 Robux</p>
+<p class="text-lg font-bold text-primary mt-1">฿159</p>
+</button>
+<!-- Package 2 (Default Selected) -->
+<button class="package-card group relative text-left p-4 rounded-xl bg-primary/15 border-2 border-primary transition-all active:scale-[0.98] glow-primary-sm" onclick="selectPackage(this, '800 Robux', 299)" type="button">
+<span class="absolute -top-2.5 right-3 px-2 py-0.5 rounded-full bg-primary text-white text-[10px] font-bold tracking-wide">ยอดนิยม</span>
+<div class="flex items-center justify-between mb-2">
+<span class="material-symbols-outlined text-primary text-2xl" style="font-variation-settings: 'FILL' 1;">toll</span>
+<span class="text-[11px] font-semibold px-2 py-0.5 rounded bg-primary/20 text-primary">+โบนัส 5%</span>
+</div>
+<p class="text-base font-bold text-white">800 Robux</p>
+<p class="text-lg font-bold text-primary mt-1">฿299</p>
+</button>
+<!-- Package 3 -->
+<button class="package-card group relative text-left p-4 rounded-xl bg-[#0F0C1D]/70 border border-[#2E284D] hover:border-primary/60 transition-all active:scale-[0.98]" onclick="selectPackage(this, '1,700 Robux', 599)" type="button">
+<div class="flex items-center justify-between mb-2">
+<span class="material-symbols-outlined text-primary text-2xl" style="font-variation-settings: 'FILL' 1;">toll</span>
+<span class="text-[11px] font-semibold px-2 py-0.5 rounded bg-primary/20 text-primary">ประหยัด 8%</span>
+</div>
+<p class="text-base font-bold text-white">1,700 Robux</p>
+<p class="text-lg font-bold text-primary mt-1">฿599</p>
+</button>
+<!-- Package 4 -->
+<button class="package-card group relative text-left p-4 rounded-xl bg-[#0F0C1D]/70 border border-[#2E284D] hover:border-primary/60 transition-all active:scale-[0.98]" onclick="selectPackage(this, '4,500 Robux', 1490)" type="button">
+<div class="flex items-center justify-between mb-2">
+<span class="material-symbols-outlined text-primary text-2xl" style="font-variation-settings: 'FILL' 1;">diamond</span>
+<span class="text-[11px] font-semibold px-2 py-0.5 rounded bg-primary/20 text-primary">คุ้มค่า</span>
+</div>
+<p class="text-base font-bold text-white">4,500 Robux</p>
+<p class="text-lg font-bold text-primary mt-1">฿1,490</p>
+</button>
+<!-- Package 5 -->
+<button class="package-card group relative text-left p-4 rounded-xl bg-[#0F0C1D]/70 border border-[#2E284D] hover:border-primary/60 transition-all active:scale-[0.98]" onclick="selectPackage(this, '10,000 Robux', 3190)" type="button">
+<div class="flex items-center justify-between mb-2">
+<span class="material-symbols-outlined text-primary text-2xl" style="font-variation-settings: 'FILL' 1;">diamond</span>
+<span class="text-[11px] font-semibold px-2 py-0.5 rounded bg-primary/20 text-primary">+โบนัส 10%</span>
+</div>
+<p class="text-base font-bold text-white">10,000 Robux</p>
+<p class="text-lg font-bold text-primary mt-1">฿3,190</p>
+</button>
+<!-- Package 6 -->
+<button class="package-card group relative text-left p-4 rounded-xl bg-[#0F0C1D]/70 border border-[#2E284D] hover:border-primary/60 transition-all active:scale-[0.98]" onclick="selectPackage(this, '22,500 Robux', 6890)" type="button">
+<span class="absolute -top-2.5 right-3 px-2 py-0.5 rounded-full bg-[#1C192C] border border-primary/50 text-primary text-[10px] font-bold">แพ็กใหญ่สุดคุ้ม</span>
+<div class="flex items-center justify-between mb-2">
+<span class="material-symbols-outlined text-primary text-2xl" style="font-variation-settings: 'FILL' 1;">workspace_premium</span>
+<span class="text-[11px] font-semibold px-2 py-0.5 rounded bg-primary/20 text-primary">ลด 15%</span>
+</div>
+<p class="text-base font-bold text-white">22,500 Robux</p>
+<p class="text-lg font-bold text-primary mt-1">฿6,890</p>
+</button>
+</div>
+</section>
+<!-- Step 3: Select Payment Method -->
+<section class="rounded-xl bg-[#1C192C]/70 border border-[#2E284D] p-6 shadow-lg">
+<div class="flex items-center gap-3 mb-5">
+<div class="w-8 h-8 rounded-lg bg-primary text-white font-bold flex items-center justify-center text-sm glow-primary-sm">3</div>
+<h2 class="text-lg font-bold text-white">เลือกช่องทางการชำระเงิน</h2>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5" id="payment-grid">
+<!-- PromptPay QR (Default Selected) -->
+<button class="payment-card flex items-center gap-3.5 p-4 rounded-xl bg-primary/15 border-2 border-primary text-left transition-all glow-primary-sm" onclick="selectPayment(this, 'PromptPay QR')" type="button">
+<div class="w-11 h-11 rounded-lg bg-primary/20 flex items-center justify-center text-primary shrink-0">
+<span class="material-symbols-outlined text-2xl">qr_code_2</span>
+</div>
+<div class="flex-1">
+<p class="text-sm font-bold text-white">PromptPay QR</p>
+<p class="text-xs text-slate-300">สแกนจ่ายทันที ไม่มีค่าธรรมเนียม</p>
+</div>
+<span class="material-symbols-outlined text-primary text-xl" style="font-variation-settings: 'FILL' 1;">radio_button_checked</span>
+</button>
+<!-- TrueMoney Wallet -->
+<button class="payment-card flex items-center gap-3.5 p-4 rounded-xl bg-[#0F0C1D]/70 border border-[#2E284D] hover:border-primary/60 text-left transition-all" onclick="selectPayment(this, 'TrueMoney Wallet')" type="button">
+<div class="w-11 h-11 rounded-lg bg-[#1C192C] flex items-center justify-center text-slate-300 shrink-0">
+<span class="material-symbols-outlined text-2xl">account_balance_wallet</span>
+</div>
+<div class="flex-1">
+<p class="text-sm font-bold text-white">TrueMoney Wallet</p>
+<p class="text-xs text-slate-400">ชำระผ่านแอปทรูมันนี่ วอลเล็ท</p>
+</div>
+<span class="material-symbols-outlined text-slate-600 text-xl">radio_button_unchecked</span>
+</button>
+<!-- Bank Transfer -->
+<button class="payment-card flex items-center gap-3.5 p-4 rounded-xl bg-[#0F0C1D]/70 border border-[#2E284D] hover:border-primary/60 text-left transition-all" onclick="selectPayment(this, 'โอนผ่านธนาคาร')" type="button">
+<div class="w-11 h-11 rounded-lg bg-[#1C192C] flex items-center justify-center text-slate-300 shrink-0">
+<span class="material-symbols-outlined text-2xl">account_balance</span>
+</div>
+<div class="flex-1">
+<p class="text-sm font-bold text-white">โอนผ่านธนาคาร</p>
+<p class="text-xs text-slate-400">กสิกรไทย, ไทยพาณิชย์, กรุงไทย</p>
+</div>
+<span class="material-symbols-outlined text-slate-600 text-xl">radio_button_unchecked</span>
+</button>
+<!-- Credit / Debit Card -->
+<button class="payment-card flex items-center gap-3.5 p-4 rounded-xl bg-[#0F0C1D]/70 border border-[#2E284D] hover:border-primary/60 text-left transition-all" onclick="selectPayment(this, 'บัตรเครดิต / เดบิต')" type="button">
+<div class="w-11 h-11 rounded-lg bg-[#1C192C] flex items-center justify-center text-slate-300 shrink-0">
+<span class="material-symbols-outlined text-2xl">credit_card</span>
+</div>
+<div class="flex-1">
+<p class="text-sm font-bold text-white">บัตรเครดิต / เดบิต</p>
+<p class="text-xs text-slate-400">รองรับ Visa, Mastercard, JCB</p>
+</div>
+<span class="material-symbols-outlined text-slate-600 text-xl">radio_button_unchecked</span>
+</button>
+</div>
+</section>
+</div>
+<!-- Right Column: Sticky Order Summary (4 cols) -->
+<aside class="lg:col-span-4 lg:sticky lg:top-24">
+<div class="rounded-xl bg-[#1C192C]/90 border border-primary/40 p-6 shadow-2xl backdrop-blur-md">
+<div class="flex items-center gap-2.5 pb-4 mb-5 border-b border-[#2E284D]">
+<span class="material-symbols-outlined text-primary text-2xl">receipt_long</span>
+<h2 class="text-lg font-bold text-white">สรุปรายการสั่งซื้อ</h2>
+</div>
+<div class="space-y-3.5 text-sm mb-5">
+<div class="flex items-center justify-between">
+<span class="text-slate-400">เกม</span>
+<span class="font-semibold text-white">Roblox</span>
+</div>
+<div class="flex items-center justify-between">
+<span class="text-slate-400">แพ็กเกจที่เลือก</span>
+<span class="font-semibold text-primary" id="summary-package">800 Robux</span>
+</div>
+<div class="flex items-center justify-between">
+<span class="text-slate-400">ช่องทางชำระเงิน</span>
+<span class="font-semibold text-white" id="summary-payment">PromptPay QR</span>
+</div>
+<div class="flex items-center justify-between" id="discount-row" style="display: none;">
+<span class="text-slate-400">ส่วนลดโค้ด</span>
+<span class="font-semibold text-primary" id="summary-discount">-฿0</span>
+</div>
+</div>
+<!-- Promo Code -->
+<div class="mb-6">
+<label class="block text-xs font-medium text-slate-400 mb-2" for="promo-code">โค้ดส่วนลด (ถ้ามี) — ลองใช้: ROBUX50</label>
+<div class="flex gap-2">
+<input class="flex-1 bg-[#0F0C1D]/80 border border-[#2E284D] rounded-lg px-3 py-2 text-sm text-white placeholder-slate-500 focus:border-primary focus:ring-1 focus:ring-primary" id="promo-code" placeholder="กรอกโค้ดส่วนลด" type="text"/>
+<button class="px-4 py-2 rounded-lg bg-[#2E284D]/80 hover:bg-primary/30 text-white text-xs font-semibold transition-colors shrink-0" onclick="applyPromo()" type="button">
+                ใช้โค้ด
+              </button>
+</div>
+<p class="text-xs mt-1.5 hidden" id="promo-msg"></p>
+</div>
+<!-- Total -->
+<div class="pt-4 border-t border-[#2E284D] mb-6">
+<div class="flex items-baseline justify-between">
+<span class="text-sm font-medium text-slate-300">ยอดรวมทั้งหมด</span>
+<span class="text-2xl font-display font-bold text-primary" id="summary-total">฿299</span>
+</div>
+</div>
+<!-- Main CTA Button -->
+<button class="w-full py-3.5 px-6 rounded-xl bg-primary hover:bg-primary/90 text-white font-bold text-base transition-all glow-primary active:scale-[0.98] flex items-center justify-center gap-2" onclick="submitOrder()" type="button">
+<span class="material-symbols-outlined text-xl">bolt</span>
+            ยืนยันการสั่งซื้อ / ชำระเงิน
+          </button>
+<p class="text-[11px] text-slate-400 text-center mt-4 flex items-center justify-center gap-1.5">
+<span class="material-symbols-outlined text-sm text-primary">lock</span>
+            การทำรายการปลอดภัย เข้ารหัส SSL 256-bit
+          </p>
+</div>
+</aside>
+</div>
+</main>
+<!-- Order Confirmation Modal -->
+<div class="fixed inset-0 z-50 hidden items-center justify-center bg-black/75 backdrop-blur-sm p-4" id="order-modal">
+<div class="bg-[#1C192C] border border-primary/50 rounded-2xl max-w-md w-full p-6 shadow-2xl glow-primary text-center">
+<div class="w-14 h-14 rounded-full bg-primary/20 text-primary flex items-center justify-center mx-auto mb-4">
+<span class="material-symbols-outlined text-3xl" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+</div>
+<h3 class="text-xl font-bold text-white mb-2">สร้างรายการสั่งซื้อสำเร็จ!</h3>
+<p class="text-sm text-slate-300 mb-5">
+        ระบบได้รับคำสั่งซื้อ <span class="text-primary font-semibold" id="modal-pkg">800 Robux</span> ยอดชำระ <span class="text-white font-bold" id="modal-total">฿299</span> ผ่าน <span class="text-white font-semibold" id="modal-pay">PromptPay QR</span> เรียบร้อยแล้ว
+      </p>
+<button class="w-full py-2.5 rounded-lg bg-primary hover:bg-primary/90 text-white font-semibold text-sm transition-colors" onclick="closeModal()" type="button">
+        ตกลง
+      </button>
+</div>
+</div>
+<!-- Footer -->
+<footer class="w-full bg-[#0F0C1D]/90 mt-16 border-t border-[#2E284D]/60">
+<div class="max-w-7xl mx-auto px-4 md:px-8 py-8 flex flex-col md:flex-row justify-between items-center gap-4">
+<div class="flex flex-col sm:flex-row items-center gap-3 text-center sm:text-left">
+<span class="text-xl font-display font-bold text-primary">Ranking Shop</span>
+<span class="text-xs text-slate-400">© Ranking Shop. All rights reserved. Payment methods: PromptPay, TrueMoney Wallet, Bank Transfer.</span>
+</div>
+<div class="flex flex-wrap items-center justify-center gap-5 text-sm">
+<a class="text-slate-400 hover:text-primary transition-colors duration-200" href="#">About Us</a>
+<a class="text-slate-400 hover:text-primary transition-colors duration-200" href="#">Terms of Service</a>
+<a class="text-slate-400 hover:text-primary transition-colors duration-200" href="#">Privacy Policy</a>
+<a class="text-slate-400 hover:text-primary transition-colors duration-200" href="#">Contact Support</a>
+</div>
+</div>
+</footer>
+<script>
+    let currentPrice = 299;
+    let currentDiscount = 0;
+
+    function selectMethod(method) {
+      const gp = document.getElementById('tab-gamepass');
+      const idp = document.getElementById('tab-idpass');
+      if (method === 'gamepass') {
+        gp.className = 'method-tab flex items-center justify-center gap-2 py-2.5 px-4 rounded-lg border border-primary bg-primary/15 text-primary font-semibold text-sm transition-all';
+        idp.className = 'method-tab flex items-center justify-center gap-2 py-2.5 px-4 rounded-lg border border-[#2E284D] bg-[#0F0C1D]/60 text-slate-400 hover:text-white hover:border-primary/40 font-medium text-sm transition-all';
+      } else {
+        idp.className = 'method-tab flex items-center justify-center gap-2 py-2.5 px-4 rounded-lg border border-primary bg-primary/15 text-primary font-semibold text-sm transition-all';
+        gp.className = 'method-tab flex items-center justify-center gap-2 py-2.5 px-4 rounded-lg border border-[#2E284D] bg-[#0F0C1D]/60 text-slate-400 hover:text-white hover:border-primary/40 font-medium text-sm transition-all';
+      }
+    }
+
+    function verifyUsername() {
+      const input = document.getElementById('roblox-username').value.trim();
+      const box = document.getElementById('verify-result');
+      const nameEl = document.getElementById('verified-name');
+      nameEl.textContent = input ? input : 'GamerTH_99';
+      box.classList.remove('hidden');
+      box.classList.add('flex');
+    }
+
+    function selectPackage(el, name, price) {
+      document.querySelectorAll('.package-card').forEach(card => {
+        card.className = 'package-card group relative text-left p-4 rounded-xl bg-[#0F0C1D]/70 border border-[#2E284D] hover:border-primary/60 transition-all active:scale-[0.98]';
+      });
+      el.className = 'package-card group relative text-left p-4 rounded-xl bg-primary/15 border-2 border-primary transition-all active:scale-[0.98] glow-primary-sm';
+      currentPrice = price;
+      document.getElementById('summary-package').textContent = name;
+      updateTotal();
+    }
+
+    function selectPayment(el, name) {
+      document.querySelectorAll('.payment-card').forEach(card => {
+        card.className = 'payment-card flex items-center gap-3.5 p-4 rounded-xl bg-[#0F0C1D]/70 border border-[#2E284D] hover:border-primary/60 text-left transition-all';
+        const radio = card.querySelector('span.material-symbols-outlined:last-child');
+        radio.textContent = 'radio_button_unchecked';
+        radio.className = 'material-symbols-outlined text-slate-600 text-xl';
+        radio.style.fontVariationSettings = "'FILL' 0";
+      });
+      el.className = 'payment-card flex items-center gap-3.5 p-4 rounded-xl bg-primary/15 border-2 border-primary text-left transition-all glow-primary-sm';
+      const radio = el.querySelector('span.material-symbols-outlined:last-child');
+      radio.textContent = 'radio_button_checked';
+      radio.className = 'material-symbols-outlined text-primary text-xl';
+      radio.style.fontVariationSettings = "'FILL' 1";
+      document.getElementById('summary-payment').textContent = name;
+    }
+
+    function applyPromo() {
+      const code = document.getElementById('promo-code').value.trim().toUpperCase();
+      const msg = document.getElementById('promo-msg');
+      const discountRow = document.getElementById('discount-row');
+      msg.classList.remove('hidden');
+
+      if (code === 'ROBUX50') {
+        currentDiscount = 50;
+        msg.textContent = 'ใช้โค้ดส่วนลด ฿50 สำเร็จ!';
+        msg.className = 'text-xs mt-1.5 text-primary font-medium';
+        discountRow.style.display = 'flex';
+        document.getElementById('summary-discount').textContent = '-฿50';
+      } else {
+        currentDiscount = 0;
+        msg.textContent = 'ไม่พบโค้ดส่วนลดนี้';
+        msg.className = 'text-xs mt-1.5 text-slate-400';
+        discountRow.style.display = 'none';
+      }
+      updateTotal();
+    }
+
+    function updateTotal() {
+      const finalPrice = Math.max(0, currentPrice - currentDiscount);
+      document.getElementById('summary-total').textContent = '฿' + finalPrice.toLocaleString();
+    }
+
+    function submitOrder() {
+      document.getElementById('modal-pkg').textContent = document.getElementById('summary-package').textContent;
+      document.getElementById('modal-total').textContent = document.getElementById('summary-total').textContent;
+      document.getElementById('modal-pay').textContent = document.getElementById('summary-payment').textContent;
+      const modal = document.getElementById('order-modal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeModal() {
+      const modal = document.getElementById('order-modal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+  </script>
+</body></html>
